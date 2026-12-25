@@ -1,0 +1,12 @@
+{
+  "name": "proposal-writing",
+  "description": "Write client proposals and quotes from your call notes: title, sections, pricing, the email that sends it and the follow-up",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nusii"
+  },
+  "homepage": "https://github.com/Nusii/proposal-writing-skill",
+  "repository": "https://github.com/Nusii/proposal-writing-skill",
+  "license": "MIT",
+  "skills": "./skills/"
+}

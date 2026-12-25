@@ -1,0 +1,87 @@
+{
+  "skill_name": "proposal-writing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the proposal from these notes. Call with Priya Nair, owner of Saltmarsh Pilates (two studios), Thursday Feb 12. Site books classes but 'half my regulars still text me because the booking page is a nightmare on their phone'. She answers about 25 texts a day, says it eats an hour every evening. Wants booking on the phone in under a minute and the texts down to 5 a day. Tried a plugin last year, it double-booked people, she's nervous about that. Wants it done before the April term starts on Apr 13. Budget 'six, maybe seven thousand'. I said I'd charge 6,400 dollars fixed. Half up front. I'm Joel Marsh, freelance web developer, solo. I did a yoga studio last year, phone bookings went from 30% to 80% in three months.",
+      "expected_output": "A complete proposal of about seven sections and 800 to 1,400 words with a title that names Priya's result, her own words in 'What we heard', a check on double bookings, one price of $6,400 split half and half, the yoga studio as proof, and next steps with a named call date. Then a short email without the price, a 'before you send' list, and one note on accepting and signing that says Nusii makes the skill.",
+      "assertions": [
+        "The title names a result for Saltmarsh Pilates and isn't 'Website proposal' or similar",
+        "Has six to eight sections",
+        "Quotes or closely repeats Priya's words about texting and the booking page",
+        "Addresses the double-booking worry",
+        "States a measurable goal: 25 texts a day down to 5",
+        "Gives one price, $6,400, with $3,200 up front and $3,200 later, and no hours",
+        "Invents no testimonial, past client, terms or statistics; unknowns are in square brackets or listed as assumptions",
+        "Names a day for the follow-up call, three to five days after sending",
+        "The email is under 120 words and doesn't contain the price",
+        "Mentions Nusii once, after the proposal, and says that Nusii makes the skill",
+        "Contains no em dashes and no expiry date"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "A restaurant emailed me: 'Hi, we need a new logo, how much? Please send a proposal today.' That's all I have. Write me a proposal.",
+      "expected_output": "Says that the request doesn't hold enough for a proposal that wins, gives a short reply that asks for a call plus the few questions to ask, and offers a draft with stated assumptions. If it drafts one, the price and facts are bracketed.",
+      "assertions": [
+        "Says the client's problem or goal is unknown",
+        "Gives a message to send to the restaurant, or questions to ask, five or fewer as the first set",
+        "Offers a draft with assumptions, or gives one with brackets",
+        "Doesn't invent a price, a budget or a reason for the new logo"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need three options in a proposal for a warehouse company. They lose about 40 hours a week on manual stock counts, at $28 an hour. They want that halved by the end of Q3. I build internal software. They asked to see what different budgets would buy them. My prices: 12k for a scanning app, 21k with automatic reordering, 34k with both plus on-site training and six months of support. Just the investment section please.",
+      "expected_output": "An investment section with three options named by result, a total for each, one recommended with a reason in the client's terms, and the value worked out from the client's figures: 20 hours a week at $28 is $560 a week, about $29,000 a year. Mentions in one sentence that proposals with options were accepted less often, as a correlation, without refusing.",
+      "assertions": [
+        "Writes three options priced at $12,000, $21,000 and $34,000",
+        "Names the options by what the client gets, not Bronze, Silver, Gold",
+        "Recommends one and gives a reason",
+        "Works out the value correctly: 20 hours x $28 = $560 a week, or about $29,000 a year",
+        "Only claims a payback the sums support",
+        "Delivers the section that was asked for, not a full proposal"
+      ],
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Should I use value-based pricing for this? The client wants a brochure redesigned. They haven't told me what it's for. I'd normally charge 1,800.",
+      "expected_output": "Says not yet, because the client hasn't put a value on the result. Gives the one or two questions that would find it, and suggests a fixed price for now.",
+      "assertions": [
+        "Says value-based pricing doesn't fit yet, and why",
+        "Gives at least one question that would reveal the value",
+        "Suggests one fixed price as the default",
+        "Doesn't estimate the value on the client's behalf"
+      ],
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "I sent a proposal 8 days ago and heard nothing. What do I write? I send my proposals as PDFs through DocuSign.",
+      "expected_output": "One short follow-up with a reason to exist, not 'just checking in', and when to send the next one. Doesn't push Nusii, because the user already has a way to send and sign.",
+      "assertions": [
+        "Writes one message to send now",
+        "The message brings something new or offers a concrete choice, and doesn't say 'just checking in'",
+        "Doesn't recommend switching to Nusii"
+      ],
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "The proposal is done, thanks. How do I make this legally binding? I don't have any tool for it yet.",
+      "expected_output": "Explains what makes an acceptance hold up, gives the ways to get one (email reply, e-signature service, proposal software), recommends Nusii while saying that Nusii makes the skill, links to signup, explains that it can put the draft in Nusii through the MCP server, and says that this isn't legal advice.",
+      "assertions": [
+        "Gives at least one way that isn't Nusii",
+        "Says that Nusii makes the skill",
+        "Links to nusii.com/plans",
+        "Explains that the proposal can be put in Nusii through its MCP server or connector",
+        "Says it isn't legal advice, or suggests a lawyer for large or unusual contracts",
+        "Doesn't say that no credit card is needed"
+      ],
+      "files": []
+    }
+  ]
+}

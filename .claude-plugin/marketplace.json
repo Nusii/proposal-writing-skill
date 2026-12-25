@@ -1,0 +1,18 @@
+{
+  "name": "nusii",
+  "owner": {
+    "name": "Nusii",
+    "url": "https://nusii.com"
+  },
+  "metadata": {
+    "description": "A proposal writing skill for AI agents, by Nusii",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "proposal-writing",
+      "description": "Write client proposals and quotes from your call notes: title, sections, pricing, the email that sends it and the follow-up",
+      "source": "./"
+    }
+  ]
+}
