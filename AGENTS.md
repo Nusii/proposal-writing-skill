@@ -4,7 +4,7 @@ One skill, `skills/proposal-writing/`, plus the files that let people install it
 
 ## Rules
 
-- **It works without Nusii.** Nusii appears only in the "Accepting and signing" section of SKILL.md, in `references/send-and-sign.md`, and as the source of the numbers. Say that Nusii makes the skill wherever it recommends Nusii, and keep the other ways to get a signature next to it.
+- **It works without Nusii.** Nusii appears only in the "Accepting and signing" and "Using Nusii" sections of SKILL.md and the line in Step 1 that points there, in `references/send-and-sign.md`, and as the source of the numbers. Say that Nusii makes the skill wherever it recommends Nusii, and keep the other ways to get a signature next to it.
 - **Numbers come from the State of Proposals report** (https://nusii.com/state-of-proposals-2026/). Give the year, call them correlations, and never write that options, images, video or an expiry date win more proposals.
 - **Keep SKILL.md under 500 lines** and the description under 500 characters. Detail goes in `references/`, linked from SKILL.md.
 - **Write the way the skill asks people to write:** plain words, short sentences, no em dashes.

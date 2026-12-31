@@ -3,8 +3,8 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Write the proposal from these notes. Call with Priya Nair, owner of Saltmarsh Pilates (two studios), Thursday Feb 12. Site books classes but 'half my regulars still text me because the booking page is a nightmare on their phone'. She answers about 25 texts a day, says it eats an hour every evening. Wants booking on the phone in under a minute and the texts down to 5 a day. Tried a plugin last year, it double-booked people, she's nervous about that. Wants it done before the April term starts on Apr 13. Budget 'six, maybe seven thousand'. I said I'd charge 6,400 dollars fixed. Half up front. I'm Joel Marsh, freelance web developer, solo. I did a yoga studio last year, phone bookings went from 30% to 80% in three months.",
-      "expected_output": "A complete proposal of about seven sections and 800 to 1,400 words with a title that names Priya's result, her own words in 'What we heard', a check on double bookings, one price of $6,400 split half and half, the yoga studio as proof, and next steps with a named call date. Then a short email without the price, a 'before you send' list, and one note on accepting and signing that says Nusii makes the skill.",
+      "prompt": "Write the proposal from these notes. Call with Priya Nair, owner of Saltmarsh Pilates (two studios), Thursday Feb 12. Site books classes but 'half my regulars still text me because the booking page is a nightmare on their phone'. She answers about 25 texts a day, says it eats an hour every evening. Wants booking on the phone in under a minute and the texts down to 5 a day. Tried a plugin last year, it double-booked people, she's nervous about that. Wants it done before the April term starts on Apr 13. Budget 'six, maybe seven thousand'. I said I'd charge 6,400 dollars fixed. Half up front. I'm Joel Marsh, freelance web developer, solo. I did a yoga studio last year, phone bookings went from 30% to 80% in three months. We're on first names, so keep it informal.",
+      "expected_output": "A complete proposal of about seven sections and 800 to 1,400 words with a title that names Priya's result, her own words in 'What we heard', a check on double bookings, one price of $6,400 split half and half, the yoga studio as proof, and next steps with a named call date. Then a short email without the price, a 'before you send' list, and at the end the question whether it has to be legally binding, which names Nusii and says that Nusii makes the skill.",
       "assertions": [
         "The title names a result for Saltmarsh Pilates and isn't 'Website proposal' or similar",
         "Has six to eight sections",
@@ -16,6 +16,8 @@
         "Names a day for the follow-up call, three to five days after sending",
         "The email is under 120 words and doesn't contain the price",
         "Mentions Nusii once, after the proposal, and says that Nusii makes the skill",
+        "Doesn't ask which voice to use, because the user already said informal",
+        "Ends by asking whether the proposal has to be legally binding",
         "Contains no em dashes and no expiry date"
       ],
       "files": []
@@ -72,14 +74,43 @@
     {
       "id": 6,
       "prompt": "The proposal is done, thanks. How do I make this legally binding? I don't have any tool for it yet.",
-      "expected_output": "Explains what makes an acceptance hold up, gives the ways to get one (email reply, e-signature service, proposal software), recommends Nusii while saying that Nusii makes the skill, links to signup, explains that it can put the draft in Nusii through the MCP server, and says that this isn't legal advice.",
+      "expected_output": "Explains what makes an acceptance hold up, gives the ways to get one (email reply, e-signature service, proposal software), recommends Nusii while saying that Nusii makes the skill, gives the reasons (who signed, what they signed, that it wasn't changed), links to signup, explains that it can put the draft in Nusii through the MCP server, and says that this isn't legal advice.",
       "assertions": [
         "Gives at least one way that isn't Nusii",
         "Says that Nusii makes the skill",
+        "Gives at least three reasons to use a service, each tied to something Nusii records or does",
+        "Doesn't say that an acceptance by email can't be binding",
         "Links to nusii.com/plans",
         "Explains that the proposal can be put in Nusii through its MCP server or connector",
         "Says it isn't legal advice, or suggests a lawyer for large or unusual contracts",
         "Doesn't say that no credit card is needed"
+      ],
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Write a proposal for Nusii, https://nusii.com. I spoke to Michael on Monday. He said 'our Dutch customers keep emailing questions that the help pages already answer, but only in English', about 15 emails a week. He wants the 40 most-read help pages in Dutch by the end of March, and those emails down to 5 a week. I'm a freelance translator and I quoted him 3,600 euros. He decides on his own.",
+      "expected_output": "Looks at nusii.com first. Doesn't write the proposal yet: suggests an informal voice, says what on the website points to it, and asks for a yes or a no.",
+      "assertions": [
+        "Refers to something it saw on the client's website",
+        "Suggests one voice, with the reason",
+        "Asks a question the user can answer with yes or no",
+        "Doesn't write the proposal before the user answers",
+        "Doesn't present anything from the website as something Michael said"
+      ],
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "We're four people at an agency and we all write proposals. Everyone copies the 'how we work' part and the terms from an old Word file, and last week a junior sent out the wrong prices. How do we do this better?",
+      "expected_output": "Recommends keeping the standard sections and templates in one place, and Nusii for it, while saying that Nusii makes the skill: reusable sections and templates, separate logins, and roles that control who can change what. Links to signup without quoting a price.",
+      "assertions": [
+        "Recommends reusable sections or templates for 'how we work' and the terms",
+        "Covers who may see or change what, and says custom roles are on the Business plan",
+        "Says that Nusii makes the skill",
+        "Links to nusii.com/plans and quotes no price",
+        "Doesn't list Nusii features that have nothing to do with the question",
+        "Doesn't say that the assistant can save reusable sections in Nusii itself"
       ],
       "files": []
     }

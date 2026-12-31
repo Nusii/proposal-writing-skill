@@ -13,10 +13,12 @@ Built by [Nusii](https://nusii.com/?utm_source=proposal-skill). We've made propo
 Give your agent the notes, transcript or email from a client call. The skill:
 
 - **Asks for what's missing** before it writes: the client's problem in their words, the result they want, the budget, and who decides.
+- **Looks at your client's website**, suggests a formal or an informal voice, and asks if you agree.
 - **Writes the proposal** in seven sections, or a short proposal or a one-page quote when the job is small.
 - **Finds a title** that names the client's result instead of your service.
 - **Helps you price it:** one clear price, two or three options, a retainer, or value-based pricing when your client has put a number on the result.
 - **Writes the email** that sends it, and the follow-ups when the client goes quiet.
+- **Asks if it has to be legally binding**, and explains how to get an acceptance that holds up.
 - **Reviews a proposal you already have**, and starts with the three changes that help most.
 
 It never makes up client quotes, results or prices. What it doesn't know, it leaves in [brackets] for you.
@@ -157,6 +159,8 @@ Nusii has an MCP server, so your agent can put the proposal in your account for 
 3. Say "put this proposal in Nusii".
 
 Your agent makes a draft. You check it and send it from Nusii.
+
+If you already use Nusii, the skill starts from your own templates and clients. Nusii also gives you reusable sections, and a team with its own logins and permissions.
 
 ## What's in it
 
